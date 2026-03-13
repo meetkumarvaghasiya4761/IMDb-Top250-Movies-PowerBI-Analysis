@@ -77,4 +77,4 @@ The dataset contains information about **IMDb Top 250 Movies**, including:
 
 ## Author
 
-Meetkumar Mukeshbhai Vaghasiya
+Meetkumar  Vaghasiya
