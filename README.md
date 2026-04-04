@@ -52,8 +52,12 @@ Two scatter plots were created to analyze relationships:
 * Movie ratings remain relatively stable across years with small fluctuations.
 
 ## Dashboard Preview
+<img width="1910" height="1046" alt="1  Analysis By Genre" src="https://github.com/user-attachments/assets/9e8bac9c-df37-4300-9204-525caf04085d" />
+<img width="1904" height="1041" alt="1 1 Movie Analysis" src="https://github.com/user-attachments/assets/03d88d80-49de-4855-aa6c-a8151c557ff0" />
+<img width="1900" height="1017" alt="1 2 Movie Analysis" src="https://github.com/user-attachments/assets/a0f4a19e-372b-4d15-aa39-d810c0b4ba84" />
 
-(Add screenshots of your Power BI dashboard here)
+
+
 
 ## Dataset
 
